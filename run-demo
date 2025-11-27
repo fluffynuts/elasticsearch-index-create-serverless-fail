@@ -1,0 +1,5 @@
+#!/bin/bash
+read -p "Serverless ES instance url: " URL
+read -p "Api key: " APIKEY
+dotnet run --project elasticsearch-index-create-serverless-fail/elasticsearch-index-create-serverless-fail.csproj -- \
+  --url $URL --api-key $APIKEY
